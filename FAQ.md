@@ -21,3 +21,16 @@ Substitutions will be applied if the page address matches one of the normal (inc
 #### Which other special characters can be used?
 
 You may use an asterisk `*` to match any 0 or more characters (not needed at the beginning and the end) and a vertical bar `|` to match the beginning or the end of the URL. For example, `http://*.example.com/|` would match `http://www.example.com/` but not `http://www.example.com/whatever`.
+
+### Substitutions
+
+#### What is a regular expression?
+
+It's a way to define advanced text patterns. For more information read https://en.wikipedia.org/wiki/Regular_expression.
+
+#### Where can I learn how to write regular expressions?
+
+* https://regexone.com/ (interactive tutorial)
+* https://medium.com/factory-mind/regex-tutorial-a-simple-cheatsheet-by-examples-649dc1c3f285 (tutorial)
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions (reference)
+* https://regexr.com/ (to quickly test regexps)
